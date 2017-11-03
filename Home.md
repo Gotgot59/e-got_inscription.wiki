@@ -1,0 +1,9 @@
+Welcome to the e-got_inscription wiki!
+
+Cette action logiciel ne vise pas la mise en concurence exaserbé des humains souhaitant faire par de l'économie, cette application ne vise pas la mise en relation à but sexuel ou à caractère pornographique. Cette application vise a favorisé les rencontres professionel afin de favorisé une croissance des entreprise suivie dans l'application et les programmes de boost E-GOT.
+
+Aucunement l'auteur, ne peut être tenu responsable d'une mauvaise interpretation de l'information. Le role de l'auteur en tant qu'écrivain publique étant était refusé par un nombre conséquent d'institution malgrés un acharnement à la recherche d'emploi et une participation nombreuse a des activités travailler en dehors de sa volonté politique, social ou même démocratique. La construction de mécanisme de vote ne vise aucunement a concurencé la capacité des Etats utilisateurs de l'application. 
+Afin de validé cette avis une opération humaine de transfert d'information par clef usb ou cd envoyer par la poste avec recommander à l'élu local doit être réaliser régulièrement. L'information peut être détruite par celui-ci si l'inteligence n'est pas son but. 
+L'intelligence étant nuisible a un certain nombre de programme politique la compréhension de volonté non démocratique n'étant pas un acte marché. Techniquement l'objectif de cette plateforme de saisie est de connaitre de l'information marché, financière légal, mais vus la trame hollistique de l'application visé il y a possibilité que l'application regroupe des informations illégale.
+Techniquement la sécurité de l'individu transmettant l'information a l'élu local n'est pas considéré comme un individu a risque mais un antécédant militaire ou une activité de sport extrem est préferable pour le facteur effectuant le transfert du support physique afin de respecter les volontés de architect du logiciel. 
+
